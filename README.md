@@ -1,6 +1,6 @@
 # Wazobia Compare — Remittance Price Aggregator (Case Study)
 
-**Live app:** https://wazobiacompare.lovable.app
+**Live app:** [Wazobia Compare app](https://wazobiacompare.lovable.app)
 **Builder:** Oluwasijibomi Oderinde — Data Analyst (MSc Data Science), Eastbourne, UK
 **Contact:** [oderindesiji@gmail.com](mailto:oderindesiji@gmail.com) · [LinkedIn](https://www.linkedin.com/in/oluwasijibomi-oderinde-b1700724) · [Portfolio](https://sijibomi0909.github.io)
 
